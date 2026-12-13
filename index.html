@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What's For Dinner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo"><i class="fa-solid fa-utensils"></i></div>
+        <div>
+          <h1>What's For Dinner</h1>
+          <p>Your daily meal inspiration</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="icon-btn" type="button" aria-label="Saved meals"><i class="fa-solid fa-bookmark"></i></button>
+        <button class="icon-btn" type="button" aria-label="History"><i class="fa-solid fa-clock-rotate-left"></i></button>
+        <button class="icon-btn" type="button" aria-label="Settings"><i class="fa-solid fa-gear"></i></button>
+        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <article class="recipe-card">
+      <div class="media">
+        <img id="meal-image" alt="">
+        <div id="image-fallback" class="image-fallback" hidden></div>
+
+        <div class="rating">
+          <i class="fa-solid fa-star"></i>
+          <strong id="meal-rating"></strong>
+          <span id="meal-reviews"></span>
+        </div>
+
+        <div class="stats">
+          <div><i class="fa-solid fa-clock c-orange"></i><span>Prep Time</span><strong id="meal-prep"></strong></div>
+          <div><i class="fa-solid fa-fire-burner c-red"></i><span>Cook Time</span><strong id="meal-cook"></strong></div>
+          <div><i class="fa-solid fa-users c-blue"></i><span>Servings</span><strong id="meal-servings"></strong></div>
+        </div>
+      </div>
+
+      <div class="content">
+        <div class="details">
+          <div class="tags">
+            <span id="meal-difficulty" class="tag"></span>
+            <span id="meal-cuisine" class="tag tag-cuisine"></span>
+          </div>
+
+          <div class="title-row">
+            <h2 id="meal-name"></h2>
+            <div class="title-actions">
+              <button id="save-btn" class="square-btn" type="button" aria-label="Save meal"><i class="fa-solid fa-bookmark"></i></button>
+              <button class="square-btn" type="button" aria-label="Share meal"><i class="fa-solid fa-share-nodes"></i></button>
+            </div>
+          </div>
+          <p id="meal-description" class="description"></p>
+
+          <div id="time-warning" class="warning" hidden>
+            <i class="fa-solid fa-triangle-exclamation"></i>
+            <div>
+              <strong>Extended Preparation Time</strong>
+              <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+            </div>
+          </div>
+
+          <div class="tabs" role="tablist">
+            <button class="tab active" type="button" data-tab="ingredients"><i class="fa-solid fa-list-check"></i> Ingredients</button>
+            <button class="tab" type="button" data-tab="instructions"><i class="fa-solid fa-book-open"></i> Instructions</button>
+            <button class="tab" type="button" data-tab="nutrition"><i class="fa-solid fa-chart-pie"></i> Nutrition</button>
+            <button class="tab" type="button" data-tab="tips"><i class="fa-solid fa-lightbulb"></i> Chef's Tips</button>
+          </div>
+
+          <div id="tab-panel" class="tab-panel"></div>
+        </div>
+
+        <div class="content-footer">
+          <button id="pick-btn" class="pick-btn" type="button"><i class="fa-solid fa-shuffle"></i> Pick Another Meal</button>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
